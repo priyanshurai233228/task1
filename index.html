@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="ti.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <!-- top header -->
+      <div class="row bg-primary mb-5">
+        <div
+          class="col-12 text-center text-md-end col-md-7 text-center py-2 ps-5 gx-2"
+        >
+          <i
+            class="fa-solid fa-hourglass-start fa-beat"
+            style="color: rgb(255, 212, 59)"
+          ></i>
+          LIMITED PERIOD OFFER:<b>15% off</b> New Customer
+        </div>
+        <div class="col-12 text-center text-md-start col-md-5 fw-bolder pt-2">
+          <a href="www.google.com" class="text-start text-light"
+            >Get My Discount&nbsp<i
+              class="fa-solid fa-arrow-up-right-from-square"
+            ></i
+          ></a>
+          <i class="fa-solid fa-x cross my-2" style="color: white"></i>
+        </div>
+      </div>
+      <div class="container">
+        <div
+          class="row bg-light my-2 d-none d-md-flex p-1 rounded-top-4 shadow"
+        >
+          <div class="col-6 text-start">
+            <span class="p-2 border-end"
+              ><i class="fa-solid fa-phone pe-1 fa-shake"></i>Sales Query
+              <i class="fa-solid fa-angle-down"></i
+            ></span>
+            <span class="p-2"
+              ><i class="fa-solid fa-phone pe-1 fa-fade"></i>Support
+              <i class="fa-solid fa-angle-down"></i
+            ></span>
+          </div>
+          <div class="col-6 text-end">
+            <a href="logo.jpg" class="btn" download="CompanyLogo.jpg"
+              ><i class="fa-solid fa-download pe-1 fa-beat-fade"></i
+              >Download</a
+            >
+            <span class="border-start p-2"
+              ><i class="fa-solid fa-arrow-right-to-bracket pe-1"></i>Login<i
+                class="fa-solid fa-angle-down"
+              ></i
+            ></span>
+          </div>
+        </div>
+        <div class="row my-2 shadow rounded-bottom-4 ">
+          <nav class="navbar navbar-expand-lg rounded-bottom-4  bg-light ">
+            <div class="container-fluid ">
+              <a class="navbar-brand me-5" href="#">
+                <img
+                  src="./logo.jpg"
+                  alt="Bootstrap"
+                  width="80"
+                  height="44"
+                  class="rounded"
+                />
+              </a>
+              <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon"></span>
+              </button>
+              <div
+                class="collapse navbar-collapse ms-5 px-1"
+                id="navbarNavDropdown"
+              >
+                <ul class="navbar-nav mx-4">
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Products
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-code-fork"></i>interactions
+                          Hub</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-headphones"></i>Contact Center
+                          Studio</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-laptop-code"></i>API Connect</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-route"></i>Campaign</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-robot"></i> Voice Bot</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-brands fa-teamspeak"></i>voice Stream</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-chart-line"></i> Xtract</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Solutions
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-calendar-check"></i>BFSI</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-hospital-user"></i
+                          >Healthcare</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-book"></i>Education</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-shop"></i>Retail</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-bag-shopping"></i>Professional
+                          Services</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-basket-shopping"></i>Small
+                          Business</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-brands fa-shopify"></i>Enterprise</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-people-group"></i>Startups</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Resources
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-blog"></i>Blog</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-rocket"></i>Why Acefone</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-book-atlas"></i>Case Studies</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-podcast"></i>CX BNB Podcast</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-spiral"></i>Webinar & Events</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-calculator"></i>ROI
+                          Calculator</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                  <li class="nav-item dropdown">
+                    <a
+                      class="nav-link dropdown-toggle"
+                      href="#"
+                      role="button"
+                      data-bs-toggle="dropdown"
+                      aria-expanded="false"
+                    >
+                      Company
+                    </a>
+                    <ul class="dropdown-menu">
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-regular fa-building"></i>About Us</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-phone-volume"></i>Contact Us</a
+                        >
+                      </li>
+                      <li>
+                        <a class="dropdown-item" href="#"
+                          ><i class="fa-solid fa-user-plus"></i>Became a
+                          partner</a
+                        >
+                      </li>
+                    </ul>
+                  </li>
+                </ul>
+                <button
+                  class="btn btn-outline-primary d-flex ms-auto Demo"
+                  type="submit"
+                  data-bs-toggle="modal"
+                  data-bs-target="#exampleModal"
+                  data-bs-whatever="@mdo"
+                >
+                  Book A Demo<span
+                    ><i class="fa-solid fa-arrow-up-right-from-square ms-1"></i
+                  ></span>
+                </button>
+                <div
+                  class="modal fade"
+                  id="exampleModal"
+                  tabindex="-1"
+                  aria-labelledby="exampleModalLabel"
+                  aria-hidden="true"
+                >
+                  <div class="modal-dialog bg-light">
+                    <div class="modal-content">
+                      <div class="modal-header">
+                        <h2 class="fs-5 fw-bold" id="exampleModalLabel">
+                          Ready for a better CX stack?
+                        </h2>
+
+                        <button
+                          type="button"
+                          class="btn-close"
+                          data-bs-dismiss="modal"
+                          aria-label="Close"
+                        ></button>
+                      </div>
+                      <div class="modal-body rounded-2" data-aos="zoom-in-up">
+                        <p class="fw-bold">
+                          Let's connect to set up personalized demo for you
+                        </p>
+                        <form>
+                          <div class="mb-3">
+                            <label for="recipient-name" class="col-form-label"
+                              >Full Name:</label
+                            >
+                            <input
+                              type="text"
+                              placeholder=" "
+                              class="form-control"
+                              id="recipient-name"
+                            />
+                          </div>
+                          <div class="mb-3">
+                            <label for="message-text" class="col-form-label"
+                              >Phone Number:</label
+                            >
+                            <input
+                              type="number"
+                              class="form-control"
+                              id="recipient-name"
+                            />
+                          </div>
+                          <div class="mb-3">
+                            <label for="recipient-name" class="col-form-label"
+                              >Business email:</label
+                            >
+                            <input
+                              type="email"
+                              class="form-control"
+                              id="recipient-name"
+                            />
+                          </div>
+                          <div class="mb-3">
+                            <label for="recipient-name" class="col-form-label"
+                              >N0. of User:</label
+                            >
+                            <input
+                              type="number"
+                              class="form-control"
+                              id="recipient-name"
+                            />
+                          </div>
+                          <div class="mb-3">
+                            <label for="recipient-name" class="col-form-label"
+                              >Make call to Country:</label
+                            >
+                            <input
+                              type="number"
+                              class="form-control"
+                              id="recipient-name"
+                            />
+                          </div>
+                          <button
+                            type="button"
+                            class="btn btn-primary w-100 py-2"
+                          >
+                            Send message
+                          </button>
+                        </form>
+                      </div>
+                      <div class="modal-footer"></div>
+                    </div>
+                  </div>
+                </div>
+                <button
+                  class="btn btn-primary m-sm-2 ms-auto px-4 d-flex"
+                  type="submit"
+                >
+                  Pricing<span
+                    ><i
+                      class="fa-solid fa-xs fa-arrow-up-right-from-square ms-1"
+                    ></i
+                  ></span>
+                </button>
+              </div>
+            </div>
+          </nav>
+        </div>
+        <div class="row bg-light h-40 my-3 shadow">
+          <div
+            class="col-12 col-md-7 mt-2"
+            data-aos="fade-right"
+            data-aos-offset="300"
+            data-aos-duration="1000"
+            data-aos-easing="ease-in-sine"
+          >
+            <button
+              type="button"
+              class="btn btn-warning text-danger fw-bold my-2"
+            >
+              Looking for Bulk SMS ?
+            </button>
+            <h1 class="my-3 fw-bolder">
+              Signup & Test Bulk SMS Service For Free
+            </h1>
+            <p class="">
+              Send Bulk SMS, DLT SMS,OTP SMS, API SMS & Quick SMS without DLT
+            </p>
+            <div class="col-8 p-1">
+              <div class="border-start border-danger border-3 px-1 bg-light">
+                <span>Test our Bulk SMS Service</span>
+                <h5 class="text-danger">Free ₹50 Credit After Signup</h5>
+              </div>
+              <div class="d-flex">
+                <button
+                  type="button"
+                  class="btn btn-danger text-light fw-semibold my-2 me-1"
+                >
+                  Signup Now
+                </button>
+                <button type="button" class="btn btn-light my-1">
+                  <span class="mb-0"
+                    ><i class="fa-solid fa-phone fa-xl"></i></span
+                  ><span class="no">For Any Query <br /></span
+                  ><span class="no fw-bold"
+                    >&nbsp;&nbsp;&nbsp;&nbsp;+91 1234343425</span
+                  >
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-12 col-md-5 pe-0"
+            data-aos="fade-left"
+            data-aos-offset="300"
+            data-aos-easing="ease-in-sine"
+            data-aos-duration="1000"
+          >
+            <div class="bg-light rounded">
+              <img src="web.png" height="400px" width="100%" alt="hero_Image" />
+            </div>
+          </div>
+        </div>
+        <!-- Industry leading Certification -->
+        <div class="row my-4">
+          <h1 class="text-center my-4 fw-bold">
+            Indusrty Leading Certifications
+          </h1>
+          <marquee behaviour="alternates" scrollamount="15" class="p-1">
+            <img
+              src="https://th.bing.com/th/id/OIP.TG7tUv9NMyM_H0oQxivDwgHaGB?w=192&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://i.pinimg.com/originals/0a/db/09/0adb09b6580d9c13a6fd4af026649940.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://www.svgrepo.com/show/217131/google.svg"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+
+            <img
+              src="https://tse3.mm.bing.net/th/id/OIP.Ru0Z1YbLNwPG9I58qtSRkAHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src=" https://vectorseek.com/wp-content/uploads/2023/02/ChatGPT-Logo-Vector-768x768.jpg"
+              height="50px"
+              alt="d1"
+            />
+          </marquee>
+          <div class="p-5 m-0 mt-3">
+            <video
+              src="https://www.acefone.com/assets/img/home/dashboard2.mp4"
+              autoplay
+              loop
+              muted
+              height="300px"
+              class="w-100 h-100"
+            ></video>
+          </div>
+        </div>
+      </div>
+
+      <!-- rating and reach -->
+      <div
+        class="row rating p-3 px-5 text-md-end text-center"
+        data-aos="zoom-in"
+      >
+        <div class="col-0 col-md-1"></div>
+        <div class="col-6 col-md-2 text-start text-light mx-3">
+          <h1 class="text-warning fw-bold">5.2K+</h1>
+          <h5 class="">Global Customer</h5>
+          <p>
+            More than 5000 businesses trust Acefone's interactions suite for
+            their business communication.
+          </p>
+        </div>
+        <div class="col-6 col-md-2 text-light text-start mx-3">
+          <h1 class="text-warning fw-bold">4.7</h1>
+          <h5 class="">Rated by Users</h5>
+          <p>
+            Rated among the top providers by thousands of users across Capterra,
+            G2, Trustpilot & more.
+          </p>
+        </div>
+        <div class="col-6 col-md-2 text-light text-start mx-3">
+          <h1 class="text-warning fw-bold">2.5B+</h1>
+          <h5 class="">Built for Volume</h5>
+          <p>
+            Our servers run more than 2.5 billion calls annually without
+            sacrificing quality.
+          </p>
+        </div>
+        <div class="col-6 col-md-2 text-light text-start mx-3">
+          <h1 class="text-warning fw-bold">50%</h1>
+          <h5 class="">More Productive</h5>
+          <p>
+            Drive up agent productivity & efficiency by reducing their idle time
+            between calls.
+          </p>
+        </div>
+      </div>
+
+      <!-- pre footer section -->
+      <div class="container mt-3">
+        <!-- additional stuff -->
+        <div class="row p-2 pt-4 m-1 mb-4">
+          <div
+            class="col-12 col-md-6 mt-5 pb-4"
+            data-aos="fade-right"
+            data-aos-duration="3000"
+          >
+            <h1 class="fw-bold mt-5 ms-4">
+              Communication Bills Bothering You?
+            </h1>
+            <p class="pt-1 mb-5 ms-4">
+              Track how much expenses you can save with Acefone's interactions
+              suite.
+            </p>
+            <button
+              class="btn-success mt-5 text-center ms-4 p-3 rounded-2 bg-primary text-light border-0"
+            >
+              <i class="fa-solid fa-calculator mx-1"></i>CALCULATOR
+            </button>
+          </div>
+          <div
+            class="col-12 col-md-6"
+            data-aos="fade-left"
+            data-aos-duration="3000"
+          >
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/home/communication-bills.png"
+              alt="img"
+              height="80%"
+              width="100%"
+            />
+          </div>
+        </div>
+
+        <!-- Recommended by industry Experts -->
+        <div class="row my-5" data-aos="fade-right">
+          <h3 class="fw-bold text-center">Recommended by Industry Experts</h3>
+          <p class="text-center">
+            Acefone is recognized as a complete, easy to use cloud
+            communications solution
+          </p>
+          <marquee behaviour="alternates" scrollamount="15" class="p-1">
+            <img
+              src=" https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/getapp-category-leaders.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/capterra-shortlist.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/software-advice-front-runners.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/get-app-user-review-4.7.png"
+              alt="d1"
+              class="mx-5"
+              height="50px"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/capterra-best-value.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/software-advice-review-4.7.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/source/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/capterra-shortlist-2025.svg"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/capterra-review-4.7.svg"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/awards/get-app-user-review-4.7.png"
+              height="50px"
+              alt="d1"
+              class="mx-5"
+            />
+          </marquee>
+        </div>
+
+        <!-- Review and Award section -->
+        <div
+          class="row p-2 ps-5 my-5 text-center"
+          data-aos="zoom-in"
+          data-aos-duration="1000"
+        >
+          <h3 class="text-center fw-bold">Reviews & Awards Recognition</h3>
+          <p class="text-center mb-4 fw-semibold">
+            <b>10K+</b> HAPPY CUSTOMERS
+          </p>
+          <div class="d-flex flex-wrap justify-content-center">
+            <div
+              class="col-5 col-lg-2 bg-light border semiCard d-flex p-2 mx-3 mb-2 rounded-3"
+              data-aos="fade-right"
+              data-aos-duration="1000"
+            >
+              <div class="col-8 border-end border-2">
+                <p class="fs-4 ps-2 mb-0"><b>4.7</b>/5</p>
+                <span>
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i>
+                </span>
+              </div>
+              <img
+                src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/rating-logo/google-h.svg"
+                alt="google"
+                height="32px"
+                width="32px"
+                class="mt-3 me-2 ms-auto"
+              />
+            </div>
+            <div
+              class="col-5 mb-2 rounded-3 col-lg-2 bg-light border semiCard d-flex p-2 mx-lg-3"
+              data-aos="fade-down"
+              data-aos-duration="500"
+            >
+              <div class="col-8 border-end border-2">
+                <p class="fs-4 ps-2 mb-0"><b>4.8</b>/5</p>
+                <span>
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i>
+                </span>
+              </div>
+              <img
+                src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/rating-logo/trustpilot-h.svg"
+                alt="google"
+                height="32px"
+                width="32px"
+                class="mt-3 me-2 ms-auto"
+              />
+            </div>
+            <div
+              class="col-5 mb-2 rounded-3 col-lg-2 bg-light border semiCard d-flex p-2 mx-3"
+              data-aos="fade-up"
+              data-aos-duration="500"
+            >
+              <div class="col-8 border-end border-2">
+                <p class="fs-4 ps-2 mb-0"><b>4.7</b>/5</p>
+                <span>
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i>
+                </span>
+              </div>
+              <img
+                src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/rating-logo/g-playstore-h.svg"
+                alt="google"
+                height="32px"
+                width="32px"
+                class="mt-3 me-2 ms-auto"
+              />
+            </div>
+            <div
+              class="col-5 mb-2 rounded-3 col-lg-2 bg-light border semiCard d-flex p-2 mx-lg-3"
+              data-aos="fade-left"
+              data-aos-duration="1000"
+            >
+              <div class="col-8 border-end border-2">
+                <p class="fs-4 ps-2 mb-0"><b>4.7</b>/5</p>
+                <span>
+                  <i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i
+                  ><i
+                    class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59)"
+                  ></i>
+                </span>
+              </div>
+              <img
+                src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/source/rev-44deb9e/www.acefone.com/assets/img/acefone/rating-logo/g2-h.svg"
+                alt="google"
+                height="32px"
+                width="32px"
+                class="mt-3 me-2 ms-auto"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- contact form -->
+        <div class="row contactForm my-3 p-2" data-aos="zoom-in">
+          <div
+            class="col-12 col-lg-6 p-5"
+            data-aos="fade-right"
+            data-aos-duration="2000"
+            id="contact"
+          >
+            <h2 class="fw-bold text-light my-4">
+              Let's elevate your communication today
+            </h2>
+            <p class="text-light text-semibold mb-4">
+              Try our cloud communication solutions today.
+            </p>
+            <form
+              class="pt-2"
+              action="submit"
+              method="POST"
+              class="text-light"
+              id="contactForm"
+            >
+              <label for="name" class="my-3"
+                ><i class="fa-regular fa-user"></i>
+                <input type="text" placeholder="Full Name" name="fullName" />
+              </label>
+              <label for="email" class="my-3"
+                ><i class="fa-solid fa-at"></i>
+                <input type="email" placeholder="Business email" name="email" />
+              </label>
+              <label for="contact" class="my-3"
+                ><i class="fa-solid fa-phone"></i>
+                <input type="number" placeholder="Phone Number" name="mobile"/>
+              </label>
+              <label for="users" class="my-3"
+                ><i class="fa-solid fa-users"></i>
+                <select  id="users" name="userCount">
+                  <option value="0">No. of User</option>
+                  <option value="1">1</option>
+                  <option value="5">5</option>
+                  <option value="10">10</option>
+                  <option value="15">15</option>
+                  <option value="20">20</option>
+                  <option value="25">25</option>
+                  <option value="30">30</option>
+                </select>
+                <!-- <input type="text" placeholder="No. of Users" /> -->
+              </label>
+
+              <textarea
+                name="detail"
+                cols="49"
+                rows="5"
+                placeholder="how can we help you"
+                name="userConcern"
+              ></textarea>
+
+              <button
+                type="submit"
+                id="submitBtn"
+                class="bg-primary p-1 rounded-3 m-2 px-3 border-0 fw-semibold text-light shadow"
+              >
+                Submit
+              </button>
+            </form>
+          </div>
+          <div
+            class="col-12 col-lg-6 pt-2"
+            data-aos="fade-left"
+            data-aos-duration="2000"
+          >
+            <img
+              src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/form-bg/contact-img.png"
+              class="formImg"
+              alt="img-not-Available"
+            />
+          </div>
+        </div>
+
+        <div
+          class="row my-4 bg-light p-2 shadow border"
+          data-aos="zoom-in-right"
+          data-aos-duration="1000"
+        >
+          <div class="col-6 text-start rounded rounded-4">
+            <img src="logo.jpg" height="40px" width="70px" alt="abc" />
+          </div>
+          <div class="col-6 text-end mt-2">
+            How can we help ? <a href="">Contact us</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Section -->
+      <footer data-aos="fade-up" data-aos-duration="2000">
+        <div class="container">
+          <div class="row">
+            <!-- Solutions -->
+            <div class="col-md-2 col-6 mb-4">
+              <h6 class="border-bottom">Solutions</h6>
+              <ul class="list-unstyled">
+                <li><a href="#">Call Center Software</a></li>
+                <li><a href="#">Click to Call</a></li>
+                <li><a href="#">WhatsApp Business Calling</a></li>
+                <li><a href="#">Auto Dialer</a></li>
+                <li><a href="#">Business Phone System</a></li>
+                <li><a href="#">AI Voice Bot</a></li>
+                <li><a href="#">Virtual Number</a></li>
+                <li><a href="#">Toll Free Number</a></li>
+                <li><a href="#">VoIP Phone Service</a></li>
+                <li><a href="#">View All Solutions</a></li>
+              </ul>
+            </div>
+
+            <!-- Industries -->
+            <div class="col-md-2 col-6 mb-4">
+              <h6 class="border-bottom">Industries</h6>
+              <ul class="list-unstyled">
+                <li><a href="#">Small Business</a></li>
+                <li><a href="#">Enterprise</a></li>
+                <li><a href="#">Healthcare</a></li>
+                <li><a href="#">Retail</a></li>
+                <li><a href="#">Travel</a></li>
+                <li><a href="#">View All Industries</a></li>
+              </ul>
+              <div class="footer-divide">
+                <h6 class="border-bottom">Compare</h6>
+                <ul class="list-unstyled">
+                  <li><a href="#">Ringcentral</a></li>
+                  <li><a href="#">Ozonetel</a></li>
+                  <li><a href="#">Avaya</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Company -->
+            <div class="col-md-2 col-6 mb-4">
+              <h6 class="border-bottom">Company</h6>
+              <ul class="list-unstyled">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+                <li><a href="#">Why Acefone</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Case Studies</a></li>
+                <li><a href="#">Become a Partner</a></li>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">E‑Books</a></li>
+                <li><a href="#">Whitepaper</a></li>
+                <li><a href="#">Legal</a></li>
+              </ul>
+            </div>
+
+            <!-- Integrations -->
+            <div class="col-md-2 col-6 mb-4">
+              <h6 class="border-bottom">Integrations</h6>
+              <ul class="list-unstyled">
+                <li><a href="#">Zoho</a></li>
+                <li><a href="#">Salesforce</a></li>
+                <li><a href="#">Hubspot</a></li>
+                <li><a href="#">Microsoft Dynamics 365</a></li>
+                <li><a href="#">Zendesk</a></li>
+                <li><a href="#">Freshdesk</a></li>
+                <li><a href="#">Bitrix24</a></li>
+                <li><a href="#">View All Integrations</a></li>
+              </ul>
+            </div>
+
+            <!-- Contacts -->
+            <div class="col-md-4 col-12 mb-4">
+              <h6 class="border-bottom">Contacts</h6>
+              <p>
+                <strong>Email:</strong>
+                <a href="mailto:contact@acefone.com">contact@acefone.com</a>
+              </p>
+              <p><strong>Sales Number:</strong></p>
+              <p>
+                <img
+                  src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/icons/flags/india.png"
+                  alt="a"
+                  class="mb-1"
+                />
+                <a href="tel:18001217777">1800‑121‑7777</a><br />
+                <img
+                  src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/icons/flags/usa.png"
+                  alt=""
+                  class="mb-1"
+                /><a href="tel:8888590450">888‑859‑0450</a><br />
+                <img
+                  src="https://cdn-ileapln.nitrocdn.com/INmRZWmNMIvsGOqllqYIyJsIbikKAnbj/assets/images/optimized/rev-44deb9e/www.acefone.com/assets/img/acefone/icons/flags/uk.png"
+                  alt=""
+                  class="mb-1"
+                /><a href="tel:8000843663">800‑084‑3663</a>
+              </p>
+
+              <h6 class="mt-3">Mobile App</h6>
+              <div class="social-icons">
+                <i class="fab fa-apple"></i>
+                <i class="fab fa-google-play"></i>
+                <i class="fab fa-android"></i>
+                <i class="fab fa-windows"></i>
+              </div>
+            </div>
+          </div>
+          <hr />
+          <div class="row">
+            <div class="col-4">
+              <p>© 2026 Acefone - All rights reserved.</p>
+            </div>
+            <div class="col-4 text-center">
+              <p>Privacy |Policy | Cookie |Policy | T&C | Sitemap</p>
+            </div>
+            <div class="col-4 text-end">
+              <div class="social-icons">
+                <i class="fab fa-facebook"></i>
+                <i class="fab fa-linkedin"></i>
+                <i class="fab fa-youtube"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

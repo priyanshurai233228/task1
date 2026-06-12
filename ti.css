@@ -1,0 +1,118 @@
+body{
+  background-color: rgb(231, 231, 223);
+}
+
+.cross {
+  float: right;
+  color: white;
+}
+.no{
+  font-size: 12px;
+}
+footer {
+      background-color: #fff;
+      color: #000;
+      font-size: 0.95rem;
+      border-top: 1px solid #ddd;
+      padding: 40px 0;
+    }
+    footer h6 {
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    footer a {
+      color: #000;
+      text-decoration: none;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+    .footer-divider {
+      border-top: 1px solid #ddd;
+      margin: 1rem 0;
+    }
+    .social-icons i {
+      font-size: 1.4rem;
+      margin-right: 10px;
+      color: #000;
+      background-color: #f1f1f1;
+      border-radius: 50%;
+      padding: 10px;
+      transition: 0.3s;
+    }
+    .social-icons i:hover {
+      background-color: #007bff;
+      color: #fff;
+    }
+
+    .rating{
+      background:linear-gradient(to right,blue,pink);
+      /* color:linear-gradient(to right, red,goldenrod); */
+    }
+     
+    form label{
+      background-color:transparent;
+      color: grey;
+       border: 1px solid white;
+       border-radius: 5px;
+        margin: 5px;
+        padding: 2px;
+        width: 47%;
+        
+    }
+     
+    form input,select{
+      border: 0px;
+      padding-left: 5px;
+      font-weight: 400;
+      color: white;
+      background:transparent;
+      width: 90%;
+      text-align: center;
+      border: 1px solid  rgb(2, 2, 62);
+    }
+    textarea {
+      margin: 5px ;
+      border-radius: 5px;
+      padding: 10px;
+      width: 96%;
+      color: white;
+      font-weight: 600;
+      background: transparent;
+      
+    }
+    .formImg{
+      width: 100%;
+      height: 100%;
+      border: 0px solid white;
+      
+    }
+    .contactForm{
+      background-color: rgb(2, 2, 62);
+      /* color: white; */
+    }
+    form select option{
+      background-color: black;
+    }
+    .navbar-nav ul li a i{
+      margin-right: 5px;
+    } 
+    
+    .navbar-nav ul li a:hover{
+      color:green ;
+    }
+    .navbar-nav ul li a:active {
+      background-color: green;
+      color: white;
+
+    } 
+    .Demo{
+      color: rgb(27, 83, 180);
+    }
+    .Demo:hover{
+     background-color:green;
+     font-weight: 600;
+     color: white;
+     transform: scale(0.98);
+    }
+    
